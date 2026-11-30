@@ -1,0 +1,2243 @@
+@charset "utf-8";
+
+/* =============================================================
+
+  個別設定 : Course
+
+============================================================= */
+.header__logo.page-course img {
+  margin-top: 10px;
+}
+
+.content.page-course {
+  padding-top: 120px;
+}
+
+/*  Course Section Title
+---------------------------------------------*/
+.course__section__title {
+  margin: 0 0 6.67%;
+  text-align: center;
+}
+
+.course__section__titleEn {
+  display: block;
+  margin: 0 0 2.67%;
+  font-family: 'Hina Mincho', serif;
+  color: #a58f86;
+  font-size: 3.2rem;
+  letter-spacing: 0.08em;
+}
+
+.course__section__titleTxt {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/*  Course pageMenu
+---------------------------------------------*/
+.pageNav {
+  position: fixed;
+  z-index: 99;
+  top: 65px;
+  width: 100%;
+  max-width: 750px;
+  padding: 20px 0 10px;
+  background: #fff;
+}
+
+.pageMenu {
+  display: flex;
+  justify-content: center;
+  border-bottom: 2px solid #f4f2ec;
+}
+
+.pageMenu li {
+  margin: 0 2px;
+}
+
+.pageMenu a {
+  position: relative;
+  padding: 0 2px 10px;
+}
+
+.pageMenu a.current::after {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  content: "";
+  width: 100%;
+  height: 2px;
+  margin: 0 auto;
+  background: #a58f86;
+}
+
+/*  Fv
+---------------------------------------------*/
+
+.page-course .fv {
+  margin: -120px 0 0;
+  padding: 120px 0 0;
+}
+
+@media screen and (min-width: 641px) {
+  .page-course .fv {
+    margin: -240px 0 0;
+    padding: 170px 0 0;
+  }
+}
+
+.page-course .intro {
+  position: relative;
+  z-index: 1;
+  padding: 10% 0 40%;
+}
+
+.page-course.wd-eng .intro {
+  background: #f4f2ec url("https://kamakura-chokin.com/img/course/3rings/bg-intro.png") no-repeat center top;
+}
+
+.page-course.wd .intro {
+  background: #f4f2ec url("https://kamakura-chokin.com/img/course/wedding/bg-intro.png") no-repeat center top;
+}
+
+.page-course.eng .intro {
+  background: #f4f2ec url("https://kamakura-chokin.com/img/course/engage/bg-intro.png") no-repeat center top;
+}
+
+.page-course.anniv .intro {
+  background: #f4f2ec url("https://kamakura-chokin.com/img/course/anniversary/bg-intro.png") no-repeat center top;
+}
+
+.page-course.pair .intro {
+  background: #f4f2ec url("https://kamakura-chokin.com/img/course/pairring/bg-intro.png") no-repeat center top;
+}
+
+.page-course.weborder .intro {
+  background: #f4f2ec url("https://kamakura-chokin.com/img/course/weborder/bg-intro.png") no-repeat center top;
+}
+
+.page-course.diamond .intro {
+  background: #f4f2ec url("../../img/course/diamondpropose/bg-intro.png") no-repeat center top;
+}
+
+
+.page-course .intro__coursTitle {
+  margin: 0 0 4%;
+  padding: 0 10.67%;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.page-course .intro__headline {
+  margin: 0 0 12.67%;
+  padding: 0 10.67%;
+  font-size: 1.4rem;
+  line-height: 1.8;
+}
+
+.page-course .intro__img01 {
+  position: relative;
+  z-index: 1;
+  width: 69.33%;
+}
+
+.page-course .intro__img02 {
+  position: relative;
+  z-index: 2;
+  width: 40%;
+  margin: -24.67% 5.33% 24% auto;
+}
+
+/*  Feature
+---------------------------------------------*/
+.page-course .feature {
+  position: relative;
+  z-index: 2;
+  margin: -12% 0 0;
+  padding: 0 0 23.33%;
+  background: url("../../img/course/bg-feature.png") no-repeat center 570px;
+}
+
+.page-course .feature__title {
+  position: relative;
+  z-index: 1;
+  padding: 0 5.33% 0 0;
+}
+
+.page-course .feature__item01 {
+  position: relative;
+  z-index: 2;
+  margin: -26.67% 0 13.33%;
+}
+
+.page-course .feature__item02 {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 13.33%;
+  padding: 5.33% 0 0;
+}
+
+.page-course .feature__item02::before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  content: "";
+  width: 80%;
+  height: 146px;
+  background-image: url("../../img/course/bg-feature-img01.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course .feature__item03 {
+  position: relative;
+  z-index: 2;
+  padding: 5.33% 0 0;
+}
+
+.page-course .feature__item03::before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  content: "";
+  width: 80%;
+  height: 146px;
+  background-image: url("../../img/course/bg-feature-img02.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course .feature__img {
+  margin: 0 0 6.67%;
+  padding: 0 10.67% 0;
+}
+
+
+.page-course .feature__headline {
+  margin: 0 0 3.33%;
+  padding: 0 10.67% 0;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.1rem;
+  line-height: 1.5;
+}
+
+.page-course .feature__text {
+  padding: 0 10.67% 0;
+  line-height: 1.8;
+  letter-spacing: 0.08em;
+}
+
+.page-course .feature__notes {
+  display: block;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.page-course .revision__notice {
+  display: block;
+  margin-top: 6px;
+  margin-bottom: 6px;
+  color: #ff0000;
+}
+
+.page-course .revision__notice a {
+  color: #ff0000;
+  text-decoration: underline;
+}
+
+/*  Sample
+---------------------------------------------*/
+.page-course .sample {
+  margin: -120px 0 0;
+  padding: 120px 0 0;
+}
+
+.page-course .sample__inner {
+  position: relative;
+  padding: 8% 0 16%;
+  background: #f4f2ec;
+}
+
+.page-course .sample__title__img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 70px;
+}
+
+.page-course .sample__slide {
+  position: relative;
+  z-index: 1;
+}
+
+.page-course .sample__slide:not(.slick-initialized) .sample__slideItem:not(:first-child) {
+  display: none;
+}
+
+.page-course .sample__slideItem {
+  padding: 0 10px;
+}
+
+.page-course .sample__slideImg {
+  aspect-ratio: 3 / 2;
+  margin: 0 0 5.33%;
+  overflow: hidden;
+}
+
+.page-course .sample__slideImg img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-course .sample__slideText {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.page-course .sample__slide button {
+  cursor: pointer;
+}
+
+.page-course .sample__slide button:focus {
+  outline: none;
+}
+
+.page-course .sample__slide .slick-dots {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  z-index: 99;
+  margin: 5.33% 0 0;
+  text-align: center;
+}
+
+.page-course .sample__slide .slick-dots li {
+  display: block;
+  width: 12px;
+  margin: 0 6px;
+}
+
+.page-course .sample__slide .slick-dots>li:first-child:last-child {
+  display: none;
+}
+
+.page-course .sample__slide .slick-dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  border: none;
+  background: #fff;
+  overflow: hidden;
+  text-indent: 100%;
+  white-space: nowrap;
+}
+
+.page-course .sample__slide .slick-active button {
+  background: #a58f86;
+}
+
+/*  Information
+---------------------------------------------*/
+.page-course .info {
+  margin: -70px 0 0;
+  padding: 70px 0 0;
+  background: #f4f2ec;
+}
+
+.page-course .info__object {
+  line-height: 0;
+}
+
+.page-course .info__inner {
+  margin: -1px 0 0;
+  padding: 0 2.67% 4%;
+  background: #a58f86;
+}
+
+.page-course .info__titleEn {
+  margin: 0 0 6%;
+  font-family: 'Hina Mincho', serif;
+  color: #fff;
+  font-size: 2.1rem;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+.page-course .info__content {
+  padding: 5.33% 8% 10.67%;
+  background: #f4f2ec;
+}
+
+.page-course .info__title {
+  margin: 0 0 6.67%;
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 400;
+  font-size: 2.1rem;
+  line-height: 1.5;
+}
+
+.page-course .info__content dl {
+  margin: 0 0 4%;
+  padding: 0 0 2.67%;
+  border-bottom: 1px solid #a58f86;
+  font-size: 1.4rem;
+}
+
+.page-course .info__content dl:last-of-type {
+  margin: 0 0 9.33%;
+  border-bottom: none;
+}
+
+.page-course .info__content dt {
+  margin: 0 0 4%;
+  font-weight: 600;
+  color: #a58f86;
+}
+
+.page-course .info__content dd {
+  line-height: 1.5;
+}
+
+.page-course .info__content dd span {
+  display: block;
+  font-size: 1rem;
+}
+
+.page-course .info__fixedPriceBtn {
+  display: block;
+  margin-top: 14px;
+  width: 100%;
+  padding: 10px 12px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.page-course .info__fixedPriceText {
+  display: block;
+  margin-top: 14px;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.page-course .info__content dd span.info__fixedPriceText {
+  font: inherit;
+}
+
+.page-course.pair .info__content .price {
+  display: flex;
+  justify-content: space-between;
+}
+
+/*  Engagement side-stone campaign
+---------------------------------------------*/
+.page-course .campaign-callout {
+  display: grid;
+  grid-template-columns: 126px minmax(0, 1fr);
+  gap: 10px;
+  width: calc(100% - 24px);
+  max-width: 351px;
+  margin: 0 auto 16px;
+  padding: 10px;
+  border: 1px solid #d9d7d0;
+  border-radius: 4px;
+  background: #f5f4f0;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.page-course .campaign-callout__photo {
+  align-self: center;
+  display: block;
+  width: 126px;
+  height: 104px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.page-course .campaign-callout__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 67% 100%;
+  transform: scale(1.6);
+  transform-origin: 67% 100%;
+}
+
+.page-course .campaign-callout__body {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.page-course .campaign-callout__period {
+  margin-bottom: 4px;
+  color: #6d6d68;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.page-course .campaign-callout strong {
+  color: #2f302e;
+  font-size: 1.35rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.page-course .campaign-callout__benefit {
+  margin-top: 3px;
+  color: #5d554b;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.page-course .campaign-callout__no-break {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 374px) {
+  .page-course .campaign-callout {
+    grid-template-columns: 108px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .page-course .campaign-callout__photo {
+    width: 108px;
+    height: 104px;
+  }
+}
+
+/*  Flow
+---------------------------------------------*/
+.page-course .flow {
+  margin: -120px 0 0;
+  padding: 120px 0 0;
+}
+
+.page-course .flow__inner {
+  padding: 20% 0;
+  background: #f4f2ec url("../../img/course/bg-section.jpg") no-repeat center top;
+  background-size: 100% auto;
+}
+
+.page-course .flow__content {
+  padding: 0 8%;
+}
+
+.page-course .flow__step {
+  padding: 4.67% 0 8% 8%;
+  border-top: 1px solid #a58f86;
+  border-left: 1px solid #a58f86;
+}
+
+.page-course .flow__step:last-of-type {
+  border-bottom: 1px solid #a58f86;
+}
+
+.page-course .flow__stepImg {
+  width: 65%;
+  margin: 0 auto 1.33% 0;
+}
+
+.page-course .flow__stepText {
+  line-height: 1.8;
+  letter-spacing: 0.08em;
+}
+
+.page-course .flow__stepBox {
+  margin: 4% 0 0;
+  padding: 4%;
+  background: #fff;
+  line-height: 1.5;
+}
+
+.page-course .flow__stepBox .title {
+  margin: 0 0 2%;
+  font-weight: 500;
+}
+
+.page-course .flow__stepNotes {
+  display: block;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* 所有時間 */
+.page-course .flow__column {
+  padding: 0 8% 0 5.33%;
+}
+
+.page-course .flow__column__block {
+  display: flex;
+
+  &:last-child .flow__column__duration::after {
+    display: none;
+  }
+}
+
+.page-course .flow__column__block--notice {
+  padding-left: calc(32px + 6.67% + 8px);
+}
+
+.page-course .flow__column__duration {
+  position: relative;
+  width: 32px;
+  background: #a58f86;
+  color: #fff;
+
+  .text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%) translateX(-50%);
+    font-size: 1.6rem;
+    text-align: center;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+
+    img {
+      width: 16px;
+    }
+  }
+
+  &::after {
+    position: absolute;
+    z-index: 2;
+    bottom: -10px;
+    content: "";
+    width: 32px;
+    height: 15px;
+    background-image: url("../../img/course/flow-arrow.png");
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto;
+  }
+}
+
+
+.page-course .flow__column__content {
+  width: calc(100% - 32px);
+  padding: 0 0 0 6.67%;
+}
+
+.page-course .flow__column__step {
+  padding: 4.67% 0 6.67%;
+  border-bottom: 1px solid #a58f86;
+
+  &.bt {
+    border-top: 1px solid #a58f86;
+  }
+}
+
+.page-course .flow__column__img {
+  position: relative;
+  width: 48%;
+  margin: 0 auto 20px;
+
+  .number {
+    position: absolute;
+    top: 0;
+    left: -30px;
+    font-family: 'Hina Mincho', serif;
+    color: #a58f86;
+    font-size: 5rem;
+  }
+}
+
+.page-course .flow__column__text {
+  line-height: 1.5;
+
+  span {
+    display: block;
+    margin: 10px 0 0;
+    font-size: 1.1rem;
+  }
+}
+
+.page-course .flow__column__box {
+  margin: 20px 0 0;
+  padding: 7.33% 4%;
+  background-image: url("../../img/course/bg-flow-box.png");
+  background-size: 100% 100%;
+
+  .title {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    color: #a58f86;
+    text-align: center;
+  }
+
+  .text {
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+}
+
+/*  Design
+---------------------------------------------*/
+.page-course .design {
+  margin: -120px 0 0;
+  padding: 120px 0 0;
+}
+
+.page-course .design__head {
+  position: relative;
+  z-index: 1;
+}
+
+.page-course .design__mainTitleEn {
+  position: absolute;
+  top: 4.67%;
+  left: 5.33%;
+  font-family: 'Hina Mincho', serif;
+  color: #fff;
+  font-size: 2.1rem;
+}
+
+.page-course .design__mainTitle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 22% 0 0;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.4rem;
+  font-weight: 400;
+  color: #fff;
+  text-align: center;
+}
+
+.page-course .design__inner {
+  padding: 0 5.33%;
+}
+
+.page-course .design__content {
+  position: relative;
+  z-index: 2;
+  margin: -30% 0 0;
+  padding: 8% 5.33% 13.33%;
+  background: #fff;
+}
+
+.page-course .design__title {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  margin: 0 0 5.33%;
+  padding: 5.33% 0 0;
+  background: url("../../img/course/line-design-title.jpg") no-repeat center top;
+  background-size: 100% 5px;
+
+}
+
+.page-course .design__titleText {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.9rem;
+  font-weight: 400;
+}
+
+.page-course .design__titleEn {
+  margin: 0 0 0 3.33%;
+  font-family: 'Hina Mincho', serif;
+  color: #d0a773;
+  font-size: 1.6rem;
+}
+
+/* main diamond */
+.page-course .design__text {
+  margin: 0 0 8%;
+  line-height: 1.8;
+}
+
+.page-course .design__diamond {
+  margin: 0 0 15.33%;
+}
+
+.page-course .design__diamondList {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -4% 5.33%;
+}
+
+.page-course .design__diamondList__item {
+  width: 50%;
+  margin: 0 0 5.33%;
+  padding: 0 4%;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.page-course .design__diamondList__img {
+  margin: 0 0 1%;
+}
+
+.page-course .design__diamondList__ct {
+  margin: 0 0 1%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.page-course .design__diamond__modal {
+  display: flex;
+  justify-content: center;
+}
+
+.page-course.pair .design__diamond__modal {
+  margin: 0 0 8%;
+}
+
+.page-course .design__diamond__modalIcon {
+  width: 7.2%;
+}
+
+.page-course .design__diamond__modalText {
+  margin: 0 0 0 2.67%;
+  font-size: 1.4rem;
+  border-bottom: 1px solid #000;
+}
+
+.page-course .design__diamond__notes {
+  font-size: 1.1rem;
+}
+
+/* 　 ダイヤモンドグレード：Modal
+---------------------------------------------*/
+.modal-overlay {
+  z-index: 9998;
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.60);
+}
+
+@media screen and (min-width: 641px) {
+  .modal-overlay {
+    background-color: rgba(0, 0, 0, 0.9);
+  }
+}
+
+.modal-content {
+  display: none;
+  position: fixed;
+  top: 30%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  width: 92%;
+  max-width: 750px;
+  height: 80%;
+  margin: 0 auto;
+  font-size: 1.4rem;
+  overflow-y: scroll;
+}
+
+
+/* ダイヤモンドグレードは画面基準で配置する。
+   既存JSのインライン座標より優先し、非表示時の高さ計算に依存させない。 */
+#diamond-grade.modal-content {
+  top: 10vh !important;
+  left: 0 !important;
+  right: 0;
+  bottom: auto;
+  height: 80vh;
+  margin: 0 auto;
+}
+
+.modal-content .icon-close {
+  width: 75px;
+  margin: 0 0 0 auto;
+  cursor: pointer;
+}
+
+.modal-content .icon-close img {
+  width: 100%;
+}
+
+.boxModal {
+  max-width: 100%;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.boxModal__inner {
+  position: relative;
+  top: 0%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 0 50px;
+  line-height: 1.5;
+}
+
+.boxModal__title {
+  position: relative;
+  margin: -20px 0 20px;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.1rem;
+  text-align: center;
+}
+
+.boxModal__title span {
+  display: block;
+  width: 35px;
+  margin: 0 auto;
+}
+
+.boxModal__headline {
+  margin: 0;
+  padding: 0 5.33%;
+}
+
+.boxModal__btn {
+  width: 150px;
+  margin: 0 auto;
+  cursor: pointer;
+  line-height: 0;
+}
+
+.page-course .grade {
+  padding: 14.67% 0 0;
+  background-image: url("../../img/course/bg-modal-title.jpg");
+  background-position: top left;
+  background-size: 50px auto;
+  background-repeat: no-repeat;
+}
+
+.page-course .grade__inner {
+  padding: 0 5.33% 0;
+}
+
+.page-course .grade:last-of-type .grade__inner {
+  padding: 0 5.33% 13.33%;
+}
+
+.page-course .grade__title {
+  margin: 0 0 4%;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.9rem;
+  font-weight: 400;
+}
+
+.page-course .grade__headline {
+  margin: 0 0 8%;
+  line-height: 1.8;
+}
+
+.page-course .grade__price {
+  width: 255px;
+  margin: 0 auto;
+}
+
+.page-course .grade__price {
+  position: relative;
+  padding: 4%;
+  background-image: url("../../img/course/bg-modal-price-side.jpg");
+  background-size: contain;
+  background-repeat: repeat-y;
+}
+
+.page-course .grade__price::before {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  right: 0;
+  content: "";
+  width: 100%;
+  height: 6px;
+  margin: 0 auto;
+  background-image: url("../../img/course/bg-modal-price-top.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course .grade__price::after {
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  content: "";
+  width: 100%;
+  height: 6px;
+  margin: 0 auto;
+  background-image: url("../../img/course/bg-modal-price-bottom.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course .grade__priceTitle {
+  margin: 0 0 2.67%;
+  padding: 0 0 2.67%;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-bottom: 1px solid #a58f86;
+}
+
+.page-course .grade__price dl {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 2.67%;
+  font-size: 1.4rem;
+}
+
+.page-course .grade__price dd {
+  text-align: right;
+}
+
+.page-course .grade__notes {
+  margin: 8% 0 0;
+}
+
+
+/* diamond setting */
+.page-course .design__setting {
+  margin: 0 0 15.33%;
+}
+
+.page-course .design__settingList__item {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0 0 8%;
+}
+
+.page-course .design__settingList__img {
+  width: 35%;
+}
+
+.page-course .design__settingList__block {
+  width: 58%;
+}
+
+.page-course .design__settingList__title {
+  margin: 0 0 3%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.page-course .design__settingList__text {
+  line-height: 1.8;
+}
+
+.page-course .design__setting__notes {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* material */
+.page-course .design__material {
+  margin: 0 0 8%;
+}
+
+.page-course .design__materialList {
+  padding: 5.33% 0 0;
+}
+
+.page-course .design__materialList__item {
+  margin: 0 0 9.33%;
+}
+
+.page-course .design__materialList__img {
+  margin: 0 0 5.33%;
+}
+
+.page-course .design__materialList__title {
+  margin: 0 0 3%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.page-course .design__materialList__text {
+  line-height: 1.5;
+}
+
+.page-course .design__materialList__notes {
+  font-size: 1.1rem;
+}
+
+/* type */
+.page-course .design__type {
+  padding: 0 0 10.67%;
+}
+
+.page-course .design__typeList {
+  padding: 5.33% 0 0;
+}
+
+.page-course .design__typeList__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 5.33%;
+}
+
+.page-course .design__typeList__img {
+  width: 35%;
+}
+
+.page-course .design__typeList__block {
+  width: 58%;
+}
+
+.page-course .design__typeList__title {
+  margin: 0 0 5%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.page-course .design__typeList__text {
+  line-height: 1.8;
+}
+
+/* width */
+.page-course .design__width {
+  padding: 0 0 10.67%;
+}
+
+.page-course .design__widthList {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 5.33%;
+  padding: 5.33% 0 0;
+}
+
+.page-course .design__widthList__item {
+  width: 30%;
+  text-align: center;
+}
+
+.page-course .design__widthList__img {
+  margin: 0 0 5%;
+}
+
+.page-course .design__widthList__title {
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.page-course .design__width__notes {
+  line-height: 1.5;
+}
+
+.page-course.pair .design__widthTitle {
+  margin: 0 0 2.67%;
+  font-weight: 600;
+}
+
+.page-course.pair .design__widthList {
+  display: flex;
+  justify-content: start;
+  flex-wrap: wrap;
+  margin: 0 -1% 5.33%;
+  padding: 2% 0 0;
+}
+
+.page-course.pair .design__widthList__item {
+  width: 30%;
+  margin: 0 1% 4%;
+  text-align: center;
+}
+
+.page-course.pair .design__width__notes {
+  display: block;
+  margin: -4% 0 6%;
+}
+
+
+/* finishing */
+.page-course .design__finishing {
+  padding: 0 0 10.67%;
+}
+
+.page-course .design__finishingList {
+  padding: 5.33% 0 0;
+}
+
+.page-course .design__finishingList__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 5.33%;
+}
+
+.page-course .design__finishingList__img {
+  width: 35%;
+}
+
+.page-course .design__finishingList__block {
+  width: 58%;
+}
+
+.page-course .design__finishingList__title {
+  margin: 0 0 5%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.page-course .design__finishingList__text {
+  line-height: 1.8;
+}
+
+/* stones */
+.page-course .design__stones {
+  padding: 0 0 10.67%;
+}
+
+.page-course .design__stones__flex {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 10.67%;
+}
+
+.page-course .design__stones__flexImg {
+  width: 48%;
+}
+
+.page-course .design__stonesList {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -1%;
+}
+
+.page-course .design__stonesList__item {
+  width: 23%;
+  margin: 0 1% 5.33%;
+  text-align: center;
+}
+
+.page-course .design__stonesList__img {
+  margin: 0 0 2.67%;
+}
+
+.page-course .design__stonesList__img img {
+  display: block;
+  width: auto;
+  margin: 0 auto;
+}
+
+.page-course .design__stonesList__name {
+  line-height: 1.5;
+}
+
+.page-course .design__stonesList__name span {
+  display: block;
+  font-weight: bold;
+}
+
+.page-course .design__stones__notes {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* option */
+.page-course .design__option {
+  padding: 0 0 10.67%;
+}
+
+.page-course .design__optionList {
+  padding: 5.33% 0 0;
+}
+
+.page-course .design__optionList__item {
+  margin: 0 0 8%;
+}
+
+.page-course .design__optionList__img {
+  margin: 0 0 5.33%;
+}
+
+.page-course .design__optionList__title {
+  margin: 0 0 5%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.page-course .design__optionList__text {
+  line-height: 1.8;
+}
+
+/* ring case */
+.page-course .design__ringcase {
+  padding: 0 0 10.67%;
+}
+
+.page-course .design__ringcaseList {
+  display: flex;
+  justify-content: space-between;
+  padding: 5.33% 0 0;
+}
+
+.page-course .design__ringcaseList__item {
+  width: 48%;
+  text-align: center;
+}
+
+.page-course .design__ringcaseList__img {
+  margin: 0 0 5%;
+}
+
+.page-course .design__ringcaseList__title {
+  margin: 0 0 5%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+/* baby ring */
+.page-course .design__babyring {
+  position: relative;
+  padding: 8%;
+  background-image: url("https://kamakura-chokin.com/img/course/babyring/bg-side.jpg");
+  background-size: contain;
+  background-repeat: repeat-y;
+  margin-bottom: 10%;
+}
+
+.page-course .design__babyring::before {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  right: 0;
+  content: "";
+  width: 100%;
+  height: 6px;
+  margin: 0 auto;
+  background-image: url("https://kamakura-chokin.com/img/course/babyring/bg-head.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course .design__babyring::after {
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  content: "";
+  width: 100%;
+  height: 6px;
+  margin: 0 auto;
+  background-image: url("https://kamakura-chokin.com/img/course/babyring/bg-bottom.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course .design__babyring .design__title {
+  padding: 0;
+  background: none;
+}
+
+.page-course .design__babyring .design__text {
+  font-size: 1.4rem;
+}
+
+.page-course .design__babyring__img {
+  margin: 0 0 9.33%;
+}
+
+.page-course .design__babyringPrice__title {
+  margin: 0 0 4.67%;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.page-course .design__babyringPrice__list {
+  padding: 1.33% 0 0;
+  border-top: 1px solid #a58f86;
+}
+
+.page-course .design__babyringPrice__list:last-of-type {
+  margin: 0 0 8%;
+}
+
+.page-course .design__babyringPrice__listTitle {
+  margin: 0 0 2.67%;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.page-course .design__babyringPrice__list dl {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 2.67%;
+  font-size: 1.4rem;
+}
+
+.page-course .design__babyringPrice__list dd {
+  text-align: right;
+}
+
+.page-course .design__babyringPrice__notes {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.page-course .design__babyringPrice__notes a {
+  text-decoration: underline;
+}
+
+.page-course .design__babyring__title {
+  margin: 0 0 2%;
+  padding: 0 0 1.33%;
+  border-bottom: 1px solid #a58f86;
+  font-size: 1.4rem;
+  font-weight: 600;
+
+  span {
+    padding: 0 0 0 2%;
+    font-size: 1rem;
+    color: #f00;
+  }
+}
+
+.page-course .design__babyring__box {
+  margin: 0 0 4%;
+  padding: 1.33% 0 0;
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+.page-course .design__babyringExample {
+  margin: 4% 0 6%;
+}
+
+.page-course .design__babyringExample__title {
+  margin: 0 0 3.33%;
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.page-course .design__babyringExample__slideImg {
+  aspect-ratio: 197 / 131;
+  width: 86%;
+  margin: 0 auto 2%;
+  overflow: hidden;
+}
+
+.page-course .babyring__slide:not(.slick-initialized) .design__babyringExample__slideItem:not(:first-child) {
+  display: none;
+}
+
+.page-course .design__babyringExample__slideImg img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-course .design__babyringExample__slideText {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.page-course .design__babyringExample__slide button {
+  cursor: pointer;
+}
+
+.page-course .design__babyringExample__slide button:focus {
+  outline: none;
+}
+
+.page-course .design__babyringExample__slide .slick-dots {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  z-index: 99;
+  margin: 5.33% 0 0;
+  text-align: center;
+}
+
+.page-course .design__babyringExample__slide .slick-dots li {
+  display: block;
+  width: 12px;
+  margin: 0 6px;
+}
+
+.page-course .design__babyringExample__slide .slick-dots>li:first-child:last-child {
+  display: none;
+}
+
+.page-course .design__babyringExample__slide .slick-dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  border: none;
+  background: #f4f2ec;
+  overflow: hidden;
+  text-indent: 100%;
+  white-space: nowrap;
+}
+
+.page-course .design__babyringExample__slide .slick-active button {
+  background: #a58f86;
+}
+
+
+/*  Gallery
+---------------------------------------------*/
+.page-course .gallery {
+  margin: -120px 0 0;
+  padding: 120px 0 0;
+}
+
+.page-course .gallery__inner {
+  padding: 20% 0 10.67%;
+  background: #f4f2ec url("../../img/course/bg-section.jpg") no-repeat center top;
+  background-size: 100% auto;
+}
+
+.page-course .gallery .course__section__titleTxt {
+  font-size: 1.8rem;
+}
+
+.page-course .gallery__list {
+  padding: 0 5.6%;
+}
+
+.page-course .gallery__list ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 0 6.67%;
+}
+
+.page-course .gallery__list li {
+  width: 33.333%;
+  margin: 0 0 2.4%;
+  padding: 0 1.2%;
+}
+
+/*  Aftercare
+---------------------------------------------*/
+.page-course .aftercare {
+  margin: -120px 0 0;
+  padding: 120px 0 0;
+}
+
+.page-course .aftercare__inner {
+  position: relative;
+  padding: 15.33% 0 10% 10.67%;
+  border-left: 10px solid #a58f86;
+  scrollbar-width: none;
+}
+
+.page-course .aftercare::-webkit-scrollbar {
+  display: none;
+}
+
+.page-course .aftercare__title {
+  margin: 0 0 6%;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+  line-height: 1.67;
+}
+
+.page-course .aftercare__titleEn {
+  position: absolute;
+  top: 50%;
+  left: 2.67%;
+  font-family: 'Hina Mincho', serif;
+  color: #a58f86;
+  font-size: 1.6rem;
+  letter-spacing: 0.08em;
+  -ms-writing-mode: tb-rl;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+}
+
+.page-course .aftercare__text {
+  margin: 0 0 5.33%;
+  padding: 0 10% 0 0;
+  font-size: 1.4rem;
+  line-height: 1.8;
+}
+
+.page-course .aftercare__list {
+  margin: 0 0 10.67%;
+  padding: 0 0 6.67%;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  overflow-x: auto;
+}
+
+.page-course .aftercare__list::-webkit-scrollbar {
+  display: none;
+}
+
+.page-course .aftercare__listItem {
+  display: inline-block;
+  width: 200px;
+  margin: 0 20px 0 0;
+}
+
+.page-course .aftercare__listImg {
+  margin: 0 0 4%;
+}
+
+.page-course .aftercare__listTitle {
+  margin: 0 0 4%;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.page-course .aftercare__listText {
+  white-space: normal;
+  word-break: break-all;
+  line-height: 1.8;
+}
+
+.page-course .aftercare .link__more {
+  margin-right: 5.33%;
+}
+
+.page-course .simplebar-track.simplebar-horizontal {
+  height: 5px;
+  background: #f4f2ec;
+  border-radius: 0;
+  margin: 0 auto;
+}
+
+.page-course .simplebar-scrollbar {
+  height: 5px;
+  background: #a58f86;
+  border: none;
+  border-radius: none;
+  top: 0;
+}
+
+.page-course .simplebar-scrollbar::before {
+  display: none;
+}
+
+/*  Faq
+---------------------------------------------*/
+.page-course .faq {
+  margin: -120px 0 0;
+  padding: 120px 0 0;
+}
+
+.page-course.pair .faq {
+  margin: -120px 0 8%;
+}
+
+.page-course .faq__inner {
+  padding: 20% 0 10.67%;
+  background: #f4f2ec url("../../img/course/bg-section.jpg") no-repeat center top;
+  background-size: 100% auto;
+}
+
+/*  courseMore
+---------------------------------------------*/
+.page-course .courseMore {
+  padding: 20% 8%;
+  background: url("../../img/course/footer-bg-more.png") no-repeat center top;
+}
+
+.page-course .courseMore__title {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 5.33%;
+}
+
+.page-course .courseMore__titleImg {
+  position: absolute;
+  z-index: 2;
+  top: -60px;
+  left: -14%;
+  width: 141px;
+}
+
+.page-course .courseMore__titleText {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 0 16.67%;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+}
+
+.page-course .courseMore__img {
+  position: relative;
+  z-index: 4;
+  margin: 0 0 5.33%;
+}
+
+.page-course .courseMore__name {
+  margin: 0 0 5.33%;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.page-course .courseMore__recommend {
+  margin: 0 0 6.67%;
+}
+
+.page-course .courseMore__recommendTitle {
+  margin: 0 0 5.33%;
+  padding: 1.33% 0;
+  background: #a58f86;
+  color: #fff;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.page-course .courseMore__recommendList li {
+  position: relative;
+  margin: 0 0 2.67%;
+  padding: 0 0 0 6.67%;
+}
+
+.page-course .courseMore__recommendList li::before {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  content: "";
+  width: 16px;
+  height: 15px;
+  background-image: url("../../img/course/icon-check.png");
+  background-size: cover;
+}
+
+/*  weborderBnr
+---------------------------------------------*/
+.page-course .weborderBnr {
+  position: relative;
+  z-index: 4;
+  padding: 13.33% 8%;
+}
+
+.page-course.wd .weborderBnr,
+.page-course.eng .weborderBnr {
+  margin: -8% 0 0;
+  padding: 0 8% 13.33%;
+}
+
+
+.page-course .weborderBnr__block {
+  position: relative;
+  padding: 5.33% 4% 10% 14.67%;
+  box-sizing: border-box;
+  border: 5px solid #d0a773;
+}
+
+.page-course .weborderBnr__headline {
+  margin: 0 0 5.33%;
+  font-family: 'Noto Serif JP', serif;
+  color: #d0a773;
+  font-size: 1.8rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.page-course .weborderBnr__title {
+  position: absolute;
+  top: 12%;
+  left: 4%;
+  min-height: 360px;
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 500;
+  -ms-writing-mode: tb-rl;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-size: 1.6rem;
+}
+
+.page-course .weborderBnr__img {
+  margin: 0 0 8%;
+}
+
+.page-course .weborderBnr__text {
+  margin: 0 0 8%;
+  line-height: 1.8;
+}
+
+/*  courseBnr
+---------------------------------------------*/
+.page-course .courseBnr {
+  padding: 0 5.33% 13.33%;
+}
+
+.page-course .courseBnr__item {
+  margin: 0 0 6.67%;
+}
+
+.page-course .courseBnr__item:last-of-type {
+  margin: 0;
+}
+
+.page-course .courseBnr a {
+  display: block;
+  width: 100%;
+}
+
+/* =============================================================
+
+  個別設定 : Web order
+
+============================================================= */
+.page-course.weborder .weborder__btn {
+  text-align: center;
+}
+
+.page-course.weborder .weborder__btn .text {
+  margin: 0 0 2.67%;
+  line-height: 1.8;
+}
+
+.page-course.weborder .flow__step:last-of-type {
+  margin: 0 0 8%;
+}
+
+.page-course.weborder .flow__stepText a {
+  text-decoration: underline;
+}
+
+.page-course.weborder .samplering {
+  padding: 18.67% 5.33%;
+}
+
+.page-course.weborder .samplering__title {
+  margin: 0 0 8%;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.page-course.weborder .samplering__titleEn {
+  display: block;
+  font-family: 'Hina Mincho', serif;
+  color: #d0a773;
+  font-size: 1.6rem;
+}
+
+.page-course.weborder .samplering__titleText {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2.4rem;
+  font-weight: 400;
+  line-height: 1.67;
+}
+
+.page-course.weborder .samplering__text {
+  margin: 0 0 4%;
+  padding: 0 2.67%;
+}
+
+.page-course.weborder .samplering__text:last-of-type {
+  margin: 0 0 6%;
+  line-height: 1.8;
+}
+
+.page-course.weborder .samplering__flex {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 8%;
+}
+
+.page-course.weborder .samplering__item {
+  width: 50%;
+  padding: 0 2.67%;
+}
+
+.page-course.weborder .samplering__img {
+  margin: 0 0 2.67%;
+}
+
+.page-course.weborder .samplering__block {
+  display: flex;
+  align-items: center;
+}
+
+.page-course.weborder .samplering__block .img {
+  width: 5px;
+}
+
+.page-course.weborder .samplering__block .text {
+  width: calc(100% - 5px);
+  padding: 0 0 0 2%;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.page-course.weborder .samplering .btn {
+  width: 86%;
+  line-height: 1.35;
+}
+
+.page-course.weborder .design {
+  padding: -120px 0 18.67%;
+}
+
+.page-course.weborder .design__ringcase {
+  padding: 0;
+}
+
+.page-course.weborder .aftercare__inner {
+  background: #f4f2ec;
+}
+
+.page-course.weborder .design .btn {
+  margin: 0 auto 18.63%;
+}
+
+.page-course.weborder .faq .weborder__btn {
+  margin: 10.67% 0 0;
+}
+
+.page-course.weborder .courseMore {
+  padding: 20% 8% 10%;
+}
+
+.page-course.weborder .courseMore__text {
+  position: relative;
+  z-index: 5;
+  margin: 0 0 8%;
+  font-size: 1.4rem;
+  line-height: 1.8;
+}
+
+.page-course.weborder .courseMore__list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -4.5%;
+}
+
+.page-course.weborder .courseMore__listItem {
+  width: 46%;
+  margin: 0 2% 4%;
+}
+
+/* =============================================================
+
+  個別設定 : Diamond Propose
+
+============================================================= */
+.page-course.diamond .diamond__btn .btn:last-of-type {
+  margin: 6.67% auto 0;
+}
+
+.page-course.diamond .feature {
+  margin: -12% 0 21.33%;
+  padding: 0;
+}
+
+.page-course.diamond .feature__item03 {
+  padding: 5.33% 0 13.33%;
+}
+
+.page-course.diamond .feature__project {
+  background: #fff;
+}
+
+.page-course.diamond .feature__project__movie {
+  margin: 0 0 6.67%;
+}
+
+.page-course.diamond .feature__project__movie iframe {
+  width: 100%;
+}
+
+.page-course.diamond .feature__project__link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 4%;
+}
+
+.page-course.diamond .feature__project__link .text {
+  padding: 0 5px 5px 0;
+  border-bottom: 1px solid #000;
+  font-size: 1.4rem;
+}
+
+.page-course.diamond .feature__project__link .icon {
+  width: 16px;
+  padding: 0 0 5px;
+  border-bottom: 1px solid #000;
+}
+
+.page-course.diamond .feature__project__tieup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-course.diamond .feature__project__tieup .text {
+  font-family: 'Hina Mincho', serif;
+  font-size: 1.4rem;
+}
+
+.page-course.diamond .feature__project__tieup .logo {
+  width: 164px;
+}
+
+.page-course.diamond .info {
+  background: #fff;
+}
+
+.page-course.diamond .info .btn {
+  width: 84%;
+}
+
+.page-course.diamond .design__inner {
+  margin: 0 0 20%;
+}
+
+.page-course.diamond .design__grade__headline {
+  position: relative;
+  z-index: 10;
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+.page-course.diamond .grade {
+  position: relative;
+  z-index: 4;
+  padding: 14.67% 0 0;
+  background: none;
+}
+
+.page-course.diamond .grade.-standard {
+  z-index: 6;
+}
+
+.page-course.diamond .grade::before {
+  position: absolute;
+  z-index: -1;
+  top: -12%;
+  left: -14%;
+  content: "";
+  width: 60px;
+  height: 178px;
+  background-image: url("../../img/course/bg-modal-title.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.page-course.diamond .grade__inner {
+  padding: 0;
+}
+
+.page-course.diamond .grade:last-of-type .grade__inner {
+  padding: 0;
+}
+
+.page-course.diamond .grade__title {
+  margin: 0 0 4%;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.9rem;
+  font-weight: 400;
+}
+
+.page-course.diamond .grade__headline {
+  margin: 0 0 8%;
+  line-height: 1.8;
+}
+
+.page-course.diamond .grade__price {
+  width: 255px;
+  margin: 0 auto;
+}
+
+.page-course.diamond .grade__price {
+  position: relative;
+  padding: 4%;
+  background-image: url("../../img/course/bg-modal-price-side.jpg");
+  background-size: contain;
+  background-repeat: repeat-y;
+}
+
+.page-course.diamond .grade__price::before {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  right: 0;
+  content: "";
+  width: 100%;
+  height: 6px;
+  margin: 0 auto;
+  background-image: url("../../img/course/bg-modal-price-top.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course.diamond .grade__price::after {
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  content: "";
+  width: 100%;
+  height: 6px;
+  margin: 0 auto;
+  background-image: url("../../img/course/bg-modal-price-bottom.jpg");
+  background-size: 100% 100%;
+}
+
+.page-course .grade__priceTitle {
+  margin: 0 0 2.67%;
+  padding: 0 0 2.67%;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-bottom: 1px solid #a58f86;
+}
+
+.page-course.diamond .grade__price dl {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 2.67%;
+  font-size: 1.4rem;
+}
+
+.page-course.diamond .grade__price dd {
+  text-align: right;
+}
+
+.page-course.diamond .grade__notes {
+  margin: 8% 0 0;
+  line-height: 1.5;
+}
+
+.page-course.diamond .sample__inner {
+  background: #fff;
+}
+
+.page-course.diamond .sample__slide .slick-dots button {
+  background: #ece9e2;
+}
+
+.page-course.diamond .sample__slide .slick-active button {
+  background: #a58f86;
+}
+
+.page-course.diamond .afterpropose__inner {
+  padding: 20% 0 10%;
+  background: #f4f2ec url("../../img/course/bg-section.jpg") no-repeat center top;
+  background-size: 100% auto;
+}
+
+.page-course.diamond .afterpropose .course__section__titleEn,
+.page-course.diamond .afterpropose .course__section__titleTxt {
+  font-size: 2.4rem;
+}
+
+.page-course.diamond .afterpropose .diamond__btn {
+  margin: 13.33%;
+}
+
+.page-course.diamond .afterpropose .diamond__btn .btn {
+  width: 100%;
+  padding: 6% 0;
+}
+
+.page-course.diamond .afterpropose .diamond__btn .btn:first-of-type {
+  padding: 2.5% 0;
+  line-height: 1.2;
+}
+
+.page-course.diamond .faq {
+  margin: -120px 0 13.33%;
+}
+
+.page-course.diamond .faq .diamond__btn {
+  margin: 13.33% 0 0;
+}
+
+
+/* =============================================================
+
+  個別設定 : Course List
+
+============================================================= */
+.page-course.list {
+  padding-top: 65px;
+  overflow: hidden;
+}
+
+.page-course.list .intro {
+  padding: 10% 0 0;
+  background: #fff url("https://kamakura-chokin.com/img/course/list/bg-list.png") no-repeat center top;
+}
+
+.page-course.list .section__title {
+  margin: 0 0 6.67%;
+}
+
+.page-course.list .section__titleTxt {
+  font-size: 2.1rem;
+}
+
+.page-course.list .married {
+  padding: 8.67% 0 6.67%;
+  background: #f4f2ec;
+}
+
+.page-course.list .fashion {
+  margin: 0 0 13.33%;
+  padding: 8.67% 0 6.67%;
+  background: #ece9e2;
+}
+
+.page-course.list .courseList {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -1%;
+  padding: 0 5.33%;
+}
+
+.page-course.list .courseList li {
+  width: 50%;
+  margin: 0 0 4%;
+  padding: 0 2%;
+}
+
+/* ranking-related */
+.ranking-related {
+  padding: 5.33% 0 0;
+}
+
+.ranking-related__group {
+  margin-bottom: 8%;
+}
+
+.ranking-related__group:last-child {
+  margin-bottom: 0;
+}
+
+.ranking-related__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ranking-related__item {
+  margin-bottom: 5%;
+}
+
+.ranking-related__item:last-child {
+  margin-bottom: 0;
+}
+
+.ranking-related__link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.ranking-related__text {
+  font-size: 1.5rem;
+  text-decoration: underline;
+  color: #5b4a42;
+}

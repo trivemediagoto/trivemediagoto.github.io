@@ -1,0 +1,183 @@
+/* New copy and controls use the course page's original typography, colors and section spacing. */
+.page-course.diamond :is(.afterpropose, .diamond__choice, .diamond__necklacePhoto, .diamond__webOrder, .necklaceSimulator, .sample, .gallery) {
+  scroll-margin-top: 115px;
+}
+
+.diamond__flowImage {
+  position: relative;
+}
+
+.diamond__flowNumeral { display: block; clip-path: inset(0 70% 0 0); }
+.diamond__flowIllustration { position: absolute; inset: 0; display: block; clip-path: inset(0 0 0 30%); }
+
+.diamond__choiceNav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin: 0 8% 7%;
+  font-size: 1.4rem;
+  line-height: 1.65;
+}
+
+.diamond__choiceNav a { padding: 8px 2px 4px; border-bottom: 1px solid #a58f86; }
+.diamond__choiceNav a::after { content: " ↓"; }
+.diamond__choice > .design__title { margin-left: 8%; margin-right: 8%; }
+.diamond__choice + .diamond__choice { margin-top: 10%; }
+.diamond__sampleLink { margin-top: 5%; text-align: center; font-size: 1.4rem; line-height: 1.65; }
+.diamond__sampleLink a { padding-block: .55em; text-decoration: underline; text-underline-offset: .25em; }
+.diamond__necklaceFlow { list-style: none; }
+.diamond__stepNumber {
+  display: block;
+  margin-bottom: .3em;
+  color: #8b7269;
+  font: 4.6rem/1 'Hina Mincho', serif;
+}
+.page-course.diamond .diamond__necklaceSpecs { margin: 4% 0 0; padding: 6%; background: #fff; }
+.page-course.diamond .diamond__necklaceSpecs dl:last-of-type { margin-bottom: 0; }
+
+.necklaceSimulator {
+  margin-top: 4%;
+  padding: clamp(10px, 3vw, 16px);
+  border: 1px solid #d5c8bf;
+  background: #fff;
+  color: #493b34;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+.necklaceSimulator h4 {
+  margin: 0 0 10px;
+  font: 500 1.65rem/1.5 'Noto Serif JP', serif;
+}
+
+.necklaceSimulator .necklaceSimulator__preview { margin: 0 0 12px; line-height: 1.5; }
+.necklaceSimulator__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 38%;
+  background: #f4f0e9;
+}
+
+.necklaceSimulator figcaption {
+  display: grid;
+  gap: 2px;
+  padding: 7px 4px;
+  border-bottom: 1px solid #e6dfd8;
+  background: #faf8f5;
+  text-align: center;
+}
+
+.necklaceSimulator__selection { font-weight: 600; }
+.necklaceSimulator__note { color: #675953; font-size: 1.1rem; }
+.necklaceSimulator fieldset { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+.necklaceSimulator fieldset + fieldset { margin-top: 10px; }
+.necklaceSimulator legend { margin: 0 0 5px; padding: 0; font-weight: 600; }
+
+.necklaceSimulator__settings,
+.necklaceSimulator__chains {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.necklaceSimulator__chains { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.necklaceSimulator__option { position: relative; display: block; cursor: pointer; }
+.necklaceSimulator__option input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+
+.necklaceSimulator__tile {
+  display: flex;
+  box-sizing: border-box;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 44px;
+  padding: 4px 2px;
+  border: 1px solid #d5c8bf;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.necklaceSimulator__option input:checked + .necklaceSimulator__tile {
+  border-color: #775a51;
+  background: #f1e9e4;
+  box-shadow: inset 0 0 0 1px #775a51;
+  color: #40332d;
+  font-weight: 700;
+}
+
+.necklaceSimulator__option input:focus-visible + .necklaceSimulator__tile {
+  outline: 2px solid #69574f;
+  outline-offset: 2px;
+}
+
+.necklaceSimulator__thumbnail {
+  display: block;
+  width: min(100%, 52px);
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.necklaceSimulator__thumbnail img { display: block; transform: scale(3.25); transform-origin: center 53%; }
+.necklaceSimulator__chain { min-height: 60px; padding-block: 7px; }
+.necklaceSimulator__chainName { display: grid; justify-items: center; }
+.necklaceSimulator__chainCode { display: flex; align-items: center; gap: 5px; font-weight: 600; }
+.necklaceSimulator__priceNote { margin-inline-start: .35em; color: #675953; font-size: 1.1rem; font-weight: 400; }
+.necklaceSimulator__price { font-size: 1.45rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.necklaceSimulator__swatch { width: 11px; height: 11px; flex: 0 0 11px; border: 1px solid #9d8c7c; border-radius: 50%; background: #c9ab64; }
+.necklaceSimulator__swatch[data-metal="platinum"] { background: #d6d6d3; }
+
+.diamond__necklacePhoto {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  box-sizing: border-box;
+  margin-top: 5%;
+  padding: 12px;
+  border: 1px dashed #a58f86;
+  background: #faf8f4;
+  color: #69574f;
+  font-size: 1.3rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.diamond__necklacePhotoFinished { margin: 0 8% 6%; }
+
+.diamond__webOrder {
+  margin: 6% 8% 0;
+  padding: 5%;
+  border: 1px solid #a58f86;
+  background: #fff;
+  font-size: 1.3rem;
+  line-height: 1.8;
+}
+
+.diamond__webOrderHeader {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(8px, 2.2vw, 12px);
+  margin-bottom: 4%;
+}
+
+.diamond__webOrderHeader h4 { font: 400 clamp(1.6rem, 4.2vw, 1.7rem)/1.55 'Noto Serif JP', serif; text-wrap: balance; }
+.diamond__webOrderHeader h4 span { white-space: nowrap; }
+.diamond__webOrderIllustration { width: clamp(64px, 17vw, 88px); aspect-ratio: 1; }
+.diamond__webOrderIllustration img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+
+.page-course.diamond a:focus-visible {
+  outline: 2px solid #69574f;
+  outline-offset: 2px;
+}
+
+@media (min-width: 1260px) {
+  .page-course.diamond :is(.afterpropose, .diamond__choice, .diamond__necklacePhoto, .diamond__webOrder, .necklaceSimulator, .sample, .gallery) {
+    scroll-margin-top: 58px;
+  }
+}
